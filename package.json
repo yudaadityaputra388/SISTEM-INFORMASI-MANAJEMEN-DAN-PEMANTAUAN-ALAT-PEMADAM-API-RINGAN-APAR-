@@ -1,0 +1,13 @@
+{
+  "name": "projek-apar",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sistem Informasi Manajemen & Monitoring APAR (K3) - Polinela",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "npm ci --include=dev --prefix frontend-apar && npm run build --prefix frontend-apar && npm ci --omit=dev --prefix backend-apar",
+    "start": "node backend-apar/server.js",
+    "dev:backend": "npm run dev --prefix backend-apar",
+    "dev:frontend": "npm run dev --prefix frontend-apar"
+  }
+}
